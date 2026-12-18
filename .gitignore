@@ -1,0 +1,11 @@
+.gradle/
+build/
+*/build/
+installer/build/
+local.properties
+.idea/
+.kotlin/
+*.apk
+Tortuga-Setup.exe
+*.jks
+signing.properties
